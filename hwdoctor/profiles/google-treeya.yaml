@@ -1,0 +1,15 @@
+id: google-treeya
+description: Chromebook Google Treeya (AMD Stoney Ridge, eMMC, sin ventilador)
+match:
+  vendor: "^Google$"
+  model: "Treeya"
+thresholds:
+  cpu_temp_warn: 80
+  cpu_temp_fail: 95
+  disk_temp_warn: 55
+  disk_temp_fail: 65
+  expect_fan: false
+  expect_battery: false
+known_issues:
+  - "El eMMC no expone SMART clasico; se usa extcsd (life_time / pre_eol_info)."
+  - "El firmware MrChromebox sustituye al de ChromeOS; algunas sondas del EC no aplican."

@@ -1,0 +1,3 @@
+[console_scripts]
+hwd = hwdoctor.cli:app
+hwdoctor = hwdoctor.cli:app

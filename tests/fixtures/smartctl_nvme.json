@@ -1,0 +1,18 @@
+{
+  "device": {"name": "/dev/nvme0", "type": "nvme"},
+  "model_name": "WD Black SN770 1TB",
+  "serial_number": "22123A800123",
+  "firmware_version": "731100WD",
+  "smart_status": {"passed": true},
+  "temperature": {"current": 41},
+  "power_on_time": {"hours": 3200},
+  "nvme_smart_health_information_log": {
+    "critical_warning": 0,
+    "temperature": 41,
+    "available_spare": 100,
+    "available_spare_threshold": 10,
+    "percentage_used": 3,
+    "media_errors": 0,
+    "num_err_log_entries": 2
+  }
+}

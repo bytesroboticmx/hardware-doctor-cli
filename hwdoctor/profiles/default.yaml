@@ -1,0 +1,25 @@
+id: default
+description: Perfil generico para PC de escritorio o portatil
+match: {}
+thresholds:
+  cpu_temp_warn: 85
+  cpu_temp_fail: 100
+  gpu_temp_warn: 90
+  gpu_temp_fail: 105
+  disk_temp_warn: 60
+  disk_temp_fail: 70
+  battery_health_warn: 80
+  battery_health_fail: 60
+  battery_cycles_warn: 800
+  battery_cycles_fail: 1200
+  disk_realloc_warn: 1
+  disk_realloc_fail: 10
+  disk_crc_warn: 1
+  net_error_warn: 100
+  net_drop_warn: 1000
+  ram_available_warn_pct: 5
+  expect_fan: true
+  fan_check_temp_c: 60
+  fan_min_rpm: 200
+  expect_battery: false
+known_issues: []
